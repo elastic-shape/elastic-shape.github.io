@@ -186,7 +186,7 @@ eforma gui</code></pre><button class="copy" type="button">Copy</button></div>
     </ul> -->
 
     <h3>On a cluster (Slurm)</h3>
-    <p>A job on a cluster needs the program, not the window, so a Python without Tk is fine there. Load a Python and a compiler (on most clusters <code>module load python gcc</code>), create an environment and <code>pip install eforma.zip</code> as above. The <em>Slurm Job</em> tab of the window, on the computer where you build the job, writes the job script. The manual explains it.</p>
+    <p>A job on a cluster needs the program, not the window, so a Python without Tk is fine there. Load a Python and a compiler (on most clusters <code>module load python gcc</code>), create an environment and <code>pip install eforma.zip</code> as above. The <em>Slurm Job</em> tab of the window, on the computer where you build the job, writes the job script. Then you can move the script to the computer/location to run the job.</p>
 
     <!-- <h3>Without a compiler</h3>
     <p>Someone with a compiler can build a ready-made installation file (a &ldquo;wheel&rdquo;) once for each kind of computer with <code>python packaging/build_wheel.py</code> (included in the zip); the users of that file then need no compiler. A wheel works on the kind of computer it was built on.</p> -->
