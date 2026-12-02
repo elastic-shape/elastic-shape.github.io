@@ -95,10 +95,16 @@
         <p>Check Python and Tk: <code>py --version</code>, and <code>py -c "import tkinter"</code> must print nothing.</p>
         <h3>2. Install E-FORMA</h3>
         <p>Put <code>eforma.zip</code> in a folder and open a terminal there (Command Prompt or PowerShell). Then:</p>
-        <div class="code"><pre><code>py -m venv eforma-env
-eforma-env\Scripts\python -m pip install eforma.zip
-eforma-env\Scripts\eforma doctor
-eforma-env\Scripts\eforma gui</code></pre><button class="copy" type="button">Copy</button></div>
+        <div class="code"><pre><code> # Create python environment (your choice)
+conda create --name eforma-env python=3.12
+# Activate environment
+conda activate eforma-env
+# Install E-FORMA
+pip install eforma.zip
+# (Optional) Check C Compiling properly
+eforma doctor
+# Open E-FORMA
+eforma gui</code></pre><button class="copy" type="button">Copy</button></div>
         <p>The last command opens the E-FORMA window. The third checks the installation (see below).</p>
       </div>
 
