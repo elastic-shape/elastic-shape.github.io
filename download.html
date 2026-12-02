@@ -96,6 +96,8 @@
         <h3>2. Install E-FORMA</h3>
         <p>Put <code>eforma.zip</code> in a folder and open a terminal there (Command Prompt or PowerShell). Then:</p>
         <div class="code"><pre><code># Create python environment (your choice)
+        <p><strong>Optional GPU:</strong> to run the elastic-varifold registration on an NVIDIA GPU, run <code>eforma-env/bin/eforma install-gpu</code> once (Windows: <code>eforma-env\Scripts\eforma install-gpu</code>); it picks the PyTorch build that matches your driver. Then check with <code>eforma doctor</code>.</p>
+
 conda create --name eforma-env python=3.12
 # Activate environment
 conda activate eforma-env
