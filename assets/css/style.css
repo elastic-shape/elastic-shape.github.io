@@ -265,3 +265,14 @@ details > .cite-list { margin-top: .5rem; }
 .facts > div { display: contents; }
 .btn.disabled { opacity: .55; pointer-events: none; }
 .download-main .note, .download-main .note p, .download-main .note strong { color: var(--ink); }
+
+
+.theory-video-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 700px) {
+  .theory-video-grid {
+    grid-template-columns: 1fr;
+  }
+}
