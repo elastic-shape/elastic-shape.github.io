@@ -279,8 +279,8 @@ details > .cite-list { margin-top: .5rem; }
 
 /* hero with the animation on the right */
 .hero { overflow: clip; }  /* like hidden, but keeps the sticky animation working */
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
-.hero-media { position: sticky; top: 5.5rem; margin-top: .4rem; border-radius: 18px; overflow: hidden; aspect-ratio: 16 / 9;
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.hero-media { position: sticky; top: 5.5rem; border-radius: 18px; overflow: hidden; aspect-ratio: 16 / 9;
               background: #0d1233; border: 1px solid rgba(255,255,255,.16); box-shadow: 0 22px 48px rgba(4,14,48,.5); }
 .hero-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 960px) {
