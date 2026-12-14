@@ -287,3 +287,14 @@ details > .cite-list { margin-top: .5rem; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-media { position: static; order: -1; max-width: 480px; margin: 0 0 .6rem; }
 }
+
+@media (min-width: 961px) {
+  .hero .container {
+    max-width: 1400px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 2rem;
+  }
+}
